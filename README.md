@@ -21,11 +21,21 @@ Step 7: Create a simple wireframe or interface using a UI/UX design tool.
 Step 8: Evaluate how the design improves user interaction and experience.
 
 ## OUTPUT:
-<img width="614" height="857" alt="image" src="https://github.com/user-attachments/assets/f6894319-2205-449e-b651-f5618e0a1606" /><br>
-<img width="449" height="693" alt="image" src="https://github.com/user-attachments/assets/650a7088-40a2-425c-8cf2-52d364d412a7" /><br>
-<img width="495" height="690" alt="image" src="https://github.com/user-attachments/assets/6a0d6f51-262f-4be3-8feb-e598731837c8" /><br>
-<img width="465" height="699" alt="image" src="https://github.com/user-attachments/assets/3fbeea61-0f4c-45fb-9826-c57632b17e5f" /><br>
-<img width="485" height="534" alt="image" src="https://github.com/user-attachments/assets/d592365f-1d11-49ab-9b36-2bca264619ff" /><br>
+![Image to PDF 20260216 15 11 46_page-0001](https://github.com/user-attachments/assets/6e4d730f-1eb7-4871-939a-537a01c34195)
+<br>
+![Image to PDF 20260216 15 11 46_page-0002](https://github.com/user-attachments/assets/324fd8d8-b29e-4bb6-8af6-3f5aedbcbc56)
+<br>
+![Image to PDF 20260216 15 11 46_page-0003](https://github.com/user-attachments/assets/b16e6575-8fd8-4be2-b04e-647568f5a8c9)
+<br>
+![Image to PDF 20260216 15 11 46_page-0004](https://github.com/user-attachments/assets/bc8f5408-ee62-4a4f-a633-26ddf83bdd9c)
+<br>
+![Image to PDF 20260216 15 11 46_page-0005](https://github.com/user-attachments/assets/27e43e31-d94a-453b-bd02-cad6e832f983)
+<br>
+![Image to PDF 20260216 15 11 46_page-0006](https://github.com/user-attachments/assets/4f7b1b1f-1fdf-46bf-8ebf-8cd7c27d9559)
+
+
+
+
 
 ## Result:
 
